@@ -5,7 +5,7 @@ import uuid
 from flask import Flask, request, jsonify
  
 app = Flask(__name__)
-
+ 
 def get_db():
     conn = sqlite3.connect("jobs.db")
     conn.execute(
